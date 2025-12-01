@@ -1,0 +1,17 @@
+[package]
+name = "fmp4_demuxer_lib"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+time = "0.3.44"
+bytes = "1.11.0"
+anyhow = "1.0.100"
+ac-ffmpeg = "0.19.0"
+tokio = { version = "1.48.0", features = ["rt-multi-thread"]}
+tokio-tungstenite = { version = "=0.28.0", features = ["native-tls"] }
+tungstenite = "0.28.0"
+futures-util = { version = "0.3.31", default-features = false, features = ["sink", "std"] }
+axum = { version = "0.8.7", features = ["ws"] }
+serde_json = "1.0.145"
+mp4-atom = "0.9.1"
